@@ -1,4 +1,10 @@
 /* Full-height screen with the sign-in content centered in the viewport. */
+.login-header {
+  position: absolute;
+  top: var(--sds-size-space-0);
+  left: var(--sds-size-space-0);
+}
+
 .login {
   min-height: 100dvh;
   display: flex;
