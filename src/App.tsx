@@ -1,16 +1,8 @@
-import { Section, Flex, Button, Footer } from "sds-futu";
+import { useAuth } from "sds-futu";
+import LoginPage from "./pages/LoginPage";
+import SignedInPage from "./pages/SignedInPage";
 
 export default function App() {
-  return (
-    <>
-      <Section>
-        <Flex direction="column" gap="600">
-          <Button variant="primary" onPress={() => alert("SDS works")}>
-            Hello SDS
-          </Button>
-        </Flex>
-      </Section>
-      <Footer />
-    </>
-  );
+  const { user } = useAuth();
+  return user ? <SignedInPage /> : <LoginPage />;
 }
