@@ -1,0 +1,29 @@
+/* Full-height mobile screen: content at the top, account and legal links at the bottom. */
+.login {
+  min-height: 100dvh;
+  display: flex;
+  box-sizing: border-box;
+}
+
+.login__layout {
+  flex: 1;
+}
+
+.login__subtitle,
+.login__legal {
+  color: var(--sds-color-text-default-secondary);
+}
+
+.login__legal {
+  text-align: center;
+}
+
+.login__error {
+  color: var(--sds-color-text-danger-default);
+}
+
+/* Keep the link on one line; the checkbox field gives up the space instead. */
+.login__forgot {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
