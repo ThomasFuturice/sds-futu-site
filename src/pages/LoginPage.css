@@ -12,6 +12,11 @@
   margin-inline: auto;
 }
 
+.login__title,
+.login__subtitle {
+  text-align: center;
+}
+
 .login__subtitle,
 .login__legal {
   color: var(--sds-color-text-default-secondary);

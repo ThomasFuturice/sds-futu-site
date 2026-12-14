@@ -45,7 +45,7 @@ export default function LoginPage() {
       >
         <Flex direction="column" alignSecondary="stretch" gap="800">
           <Flex direction="column" gap="200">
-            <TextTitlePage>Welcome back</TextTitlePage>
+            <TextTitlePage className="login__title">Welcome back</TextTitlePage>
             <Text className="login__subtitle">
               Sign in to pick up where you left off.
             </Text>
