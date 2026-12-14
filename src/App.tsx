@@ -1,11 +1,12 @@
-import { Section, Flex, Button, Footer } from "sds-futu";
+import { Button, Flex, Footer, Header, Section } from "sds-futu";
 
 export default function App() {
   return (
     <>
-      <Section>
+      <Header />
+      <Section padding="600">
         <Flex direction="column" gap="600">
-          <Button variant="primary" onPress={() => alert("SDS works")}>
+          <Button variant="neutral" onPress={() => alert("SDS works")}>
             Hello SDS
           </Button>
         </Flex>
