@@ -1,0 +1,6 @@
+{
+  "permissions": {
+    "additionalDirectories": ["../sds-futu"],
+    "deny": ["Edit(node_modules/sds-futu/**)", "Write(node_modules/sds-futu/**)"]
+  }
+}
