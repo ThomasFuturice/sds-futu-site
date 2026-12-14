@@ -1,0 +1,16 @@
+.page-accordion-section {
+  --padding-y-top: var(--sds-size-space-0);
+  --padding-y-bottom: var(--sds-size-space-2400);
+}
+
+.page-accordion {
+  padding: var(--sds-size-space-1600);
+}
+
+.page-accordion-mobile {
+  padding: var(--sds-size-space-600) var(--sds-size-space-0);
+}
+
+.faq-accordion {
+  max-width: calc(var(--sds-size-space-4000) * 4);
+}
